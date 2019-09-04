@@ -5,7 +5,7 @@
    > https://github.com/NIAGroup/Python101-Fall19  
    > Watch Repository
 3. Install Git Bash:
-   > https://git-scm.com/downloads/win  
+   > https://git-scm.com/download/win  
    > Recommended: 32bit version  
    > Choose all default settings
 4. While inside of the git bash commandline, modify proxy to support github access by executing
