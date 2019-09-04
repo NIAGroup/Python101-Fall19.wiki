@@ -2,7 +2,7 @@
 1. Sign-Up for a GitHub Account
    > https://github.com
 2. Go to Python 101 Repository
-   > https://github.com/NIAGroup/Python-101-2019  
+   > https://github.com/NIAGroup/Python101-Fall19  
    > Watch Repository
 3. Install Git Bash:
    > https://git-scm.com/downloads/win  
@@ -14,16 +14,13 @@
    > Note: Git bash will be used to make updates to the repository and submit them to the remote repository
 5. Clone Repository   
    > Inside Git Bash commandline clone the Python-101-2019  repo  
-   > ```git clone https://github.com/NIAGroup/Python-101-2019.git ```
+   > ```git clone https://github.com/NIAGroup/Python101-Fall19.git ```
    
    > List all files in your directory   
    > ```ls```
    
    > Change directory to the Python 101 repository you just cloned   
-   > ```cd Python-101-2019```
-
-   > Change directory to Week1    
-   > ```cd Week1```  
+   > ```cd Python101-Fall19``` 
 6. Create a Branch of the Repository  
    > ```git checkout -b <branch name>```
 7. Create Your Directory and a Text File  
@@ -46,7 +43,6 @@
    > ```git commit -m "<Comment describing what change you performed>"```
   
    >Push your changes to your local branch   
-   > ```git push origin <branch name>```
-9. Repeat step 7 for each "Week #" in the Python-101-2019 repo. Add,commit and push all changes.  
+   > ```git push origin <branch name>``` 
 
   
